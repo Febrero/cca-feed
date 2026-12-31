@@ -20543,5 +20543,26 @@
       <g:price>5.00 EUR</g:price>
     </g:shipping>
   </item>
+  <item>
+    <g:id>l-10012345</g:id>
+    <g:title>Uma Jóia da Iluminura Portuguesa – J. Cardoso Gonçalves (1931)</g:title>
+    <g:description>Gonçalves, J. Cardoso. UMA JÓIA DA ILUMINURA PORTUGUESA, O Missal Pontifical de Estevão Gonçalves Neto, Edições Pátria, Gaia, MCMXXXI {1931]. In-4º, de 64 pp., brochado. 2ª edição (a 1ª edição é de 1927). Estudo e apresentação do (presumível) arqueólogo J. Cardoso Gonçalves, “da Associação dos Arqueólogos Portugueses”, c/ ilustrações a cores e a preto e br., impressas s/ papel couché colado nas pp., a 1ª das quais se apresenta na capa de brochura da frente e que reproduz, a cores, a 1ª letra iluminada do referido manuscrito. Icluída na colecção Estudos-Nacionais, c/ o nº VI. Sobre o A., infelizmente, nada mais se conseguiu apurar, além da referência citada acima, que consta na capa. Estado de conservação: capas de brochura c/ acidez das extremidades; desgaste no pé da lombada; mancha antiga na pág ex-libris inicial, proveniente possivelmente da remoção do mesmo; sinais ligeiros de manuseamento. Dim.: 25 x 18 cm.</g:description>
+    <g:link>https://www.caramulocom.art/e-commerce/gon%C3%A7alves-j-cardoso-uma-j%C3%93ia-da-iluminura-portuguesa</g:link>
+    <g:image_link>https://files.cdn-files-a.com/uploads/5474177/800_6b355e52c6082.jpg</g:image_link>
+    <g:additional_image_link>https://files.cdn-files-a.com/uploads/5474177/800_6b355e68d8219.jpg</g:additional_image_link>
+    <g:additional_image_link>https://files.cdn-files-a.com/uploads/5474177/800_6b355e7dbc22c.jpg</g:additional_image_link>
+    <g:additional_image_link>https://files.cdn-files-a.com/uploads/5474177/800_6b355eb091c09.jpg</g:additional_image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>23.00 EUR</g:price>
+    <g:condition>used</g:condition>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Livros</g:product_type>
+    <g:google_product_category>784</g:google_product_category>
+    <g:shipping>
+      <g:country>PT</g:country>
+      <g:service>CTT correio registado</g:service>
+      <g:price>5.00 EUR</g:price>
+    </g:shipping>
+  </item>
 </channel>
 </rss>
